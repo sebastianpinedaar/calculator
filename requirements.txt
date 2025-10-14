@@ -1,0 +1,6 @@
+# No external dependencies required for the basic calculator
+# Python 3.6+ is sufficient
+
+# For development and testing (optional):
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
